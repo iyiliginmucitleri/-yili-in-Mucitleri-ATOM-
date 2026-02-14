@@ -1,0 +1,40 @@
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Build
+build/
+dist/
+
+# dotenv
+.env
+
+# VSCode
+.vscode/
+
+# Mac ve Windows sistem dosyaları
+.DS_Store
+Thumbs.db
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Gizli anahtar ve token dosyaları
+token.json
+oauth-client-id.json
+
+# Yüklenen dosyalar
+backend/uploads/
+
+# Logs
+*.log
+
+# IDE
+.idea/

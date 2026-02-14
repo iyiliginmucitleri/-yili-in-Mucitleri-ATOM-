@@ -1,0 +1,105 @@
+{
+  "users": [
+    {
+      "_id": "664a1f1e1a2b3c4d5e6f7a8b",
+      "name": "Ayşe Yılmaz",
+      "email": "ayse@example.com",
+      "passwordHash": "$2b$10$abc123...",
+      "role": "student",
+      "enrolledCourses": ["101", "102"]
+    },
+    {
+      "_id": "664a1f1e1a2b3c4d5e6f7a8c",
+      "name": "Mehmet Demir",
+      "email": "mehmet@example.com",
+      "passwordHash": "$2b$10$xyz456...",
+      "role": "instructor",
+      "enrolledCourses": []
+    }
+  ],
+  "courses": [
+    {
+      "_id": "101",
+      "title": "React ile Modern Web Geliştirme",
+      "description": "React ve modern web teknolojileriyle uygulama geliştirin.",
+      "category": "Frontend",
+      "instructorId": "664a1f1e1a2b3c4d5e6f7a8c",
+      "lessons": ["201", "202", "203"],
+      "image": "https://source.unsplash.com/400x200/?react,code",
+      "createdAt": "2024-06-01T10:00:00.000Z"
+    },
+    {
+      "_id": "102",
+      "title": "Node.js ile Backend Programlama",
+      "description": "Node.js ile sunucu tarafı programlamaya giriş.",
+      "category": "Backend",
+      "instructorId": "664a1f1e1a2b3c4d5e6f7a8c",
+      "lessons": ["204", "205"],
+      "image": "https://source.unsplash.com/400x200/?nodejs,server",
+      "createdAt": "2024-06-02T10:00:00.000Z"
+    }
+  ],
+  "lessons": [
+    {
+      "_id": "201",
+      "courseId": "101",
+      "title": "React'e Giriş",
+      "content": "React nedir, neden kullanılır?",
+      "videoUrl": "https://youtube.com/example1",
+      "quiz": [
+        {
+          "question": "React nedir?",
+          "options": ["Kütüphane", "Framework"],
+          "answer": "Kütüphane"
+        }
+      ]
+    },
+    {
+      "_id": "202",
+      "courseId": "101",
+      "title": "Bileşenler ve Props",
+      "content": "Bileşen yapısı ve props kullanımı.",
+      "videoUrl": "https://youtube.com/example2",
+      "quiz": []
+    },
+    {
+      "_id": "203",
+      "courseId": "101",
+      "title": "State ve Etkileşim",
+      "content": "State yönetimi ve kullanıcı etkileşimi.",
+      "videoUrl": "https://youtube.com/example3",
+      "quiz": []
+    },
+    {
+      "_id": "204",
+      "courseId": "102",
+      "title": "Node.js Nedir?",
+      "content": "Node.js'in temelleri.",
+      "videoUrl": "https://youtube.com/example4",
+      "quiz": []
+    },
+    {
+      "_id": "205",
+      "courseId": "102",
+      "title": "Express ile API",
+      "content": "Express.js ile REST API geliştirme.",
+      "videoUrl": "https://youtube.com/example5",
+      "quiz": []
+    }
+  ],
+  "progress": [
+    {
+      "_id": "301",
+      "userId": "664a1f1e1a2b3c4d5e6f7a8b",
+      "courseId": "101",
+      "completedLessons": ["201", "202"]
+    },
+    {
+      "_id": "302",
+      "userId": "664a1f1e1a2b3c4d5e6f7a8b",
+      "courseId": "102",
+      "completedLessons": ["204"]
+    }
+  ]
+}
+
